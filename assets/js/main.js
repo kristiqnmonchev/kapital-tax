@@ -56,7 +56,6 @@ const ICONS = {
   bank: '<path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4Z"/>',
   calendar: '<rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
   euro: '<path d="M4 10h12M4 14h9M19 6a7.7 7.7 0 0 0-5.2-2A7.9 7.9 0 0 0 6 12c0 4.4 3.5 8 7.8 8 2 0 3.8-.8 5.2-2"/>',
-  linkedin: '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/>',
   facebook: '<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>',
   instagram: '<rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/>'
 };
@@ -107,9 +106,8 @@ function renderChrome() {
             <a href="index.html" class="logo"><span class="wm"><span class="wm-k">Kapital</span><span class="wm-t">Tax</span></span></a>
             <p>Пълно счетоводно и данъчно обслужване за фирми и свободни професии. Точност, коректност и спокойствие — всеки месец.</p>
             <div class="socials">
-              <a href="#" aria-label="LinkedIn">${icon("linkedin")}</a>
-              <a href="#" aria-label="Facebook">${icon("facebook")}</a>
-              <a href="#" aria-label="Instagram">${icon("instagram")}</a>
+              <a href="https://www.facebook.com/KAPITALtax" target="_blank" rel="noopener" aria-label="Facebook">${icon("facebook")}</a>
+              <a href="https://www.instagram.com/kapitaltax" target="_blank" rel="noopener" aria-label="Instagram">${icon("instagram")}</a>
             </div>
           </div>
           <div>
